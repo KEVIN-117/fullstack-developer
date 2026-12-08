@@ -1,4 +1,15 @@
-# Análisis y Verificación de Información de Contacto
+---
+title: "Análisis de contactos"
+description: "Métodos para validar correos y teléfonos y relacionar datos de contacto usando fuentes abiertas y corroboración cuidadosa."
+tags:
+  - osint
+  - contactos
+  - correlacion
+  - verificacion
+cover: "/images/article-headers/header-osint-contacts.webp"
+---
+
+# Análisis de contactos
 
 ## ¿Por qué investigar contactos?
 
@@ -45,12 +56,10 @@ La información de contacto es crítica en OSINT porque:
 **Casos OSINT**:
 
 ```
-# Valida número de empleado
 - Número de contacto de empresa
 - Número personal asociado a email
 - Número en perfil de LinkedIn
 
-# Encuentra información del dueño
 - Nombre completo
 - Ubicación
 - Historial de cambios
@@ -90,12 +99,10 @@ La información de contacto es crítica en OSINT porque:
 **Casos OSINT**:
 
 ```
-# Verifica empleado
 - ¿Trabaja actualmente aquí?
 - ¿Cuál es su número correcto?
 - ¿Tiene múltiples números?
 
-# Encuentra información relacionada
 - Empleos anteriores
 - Ubicaciones confirmadas
 - Redes de contactos
@@ -125,12 +132,10 @@ La información de contacto es crítica en OSINT porque:
 **Casos OSINT**:
 
 ```
-# Identifica números en investigación
 - Números en correos comprometidos
 - Números en redes sociales
 - Números en documentos públicos
 
-# Valida información de contacto
 - Verifica si el número es activo
 - Identifica propietario actual
 - Detecta cambios de titular
@@ -155,16 +160,13 @@ La información de contacto es crítica en OSINT porque:
 **Casos OSINT**:
 
 ```
-# Búsqueda por teléfono
 - Encuentra propietario del número
 - Historial de direcciones
 - Familiares conocidos
 
-# Búsqueda por email
 - Valida propiedad de email
 - Encuentra información asociada
 
-# Búsqueda por nombre
 - Localiza a personas
 - Múltiples direcciones
 - Información de empleadores
@@ -242,11 +244,9 @@ Email conocido
 ### 2. Validación Cruzada
 
 ```
-# Tengo estos datos:
 - nombre@empresa.com
 - Teléfono: +34 612 345 678
 
-# Valido en múltiples plataformas:
 1. OkCaller: ¿El número pertenece a esa persona?
 2. HIBP: ¿Está ese email en brechas?
 3. LinkedIn: ¿El nombre coincide con perfil?
@@ -256,7 +256,6 @@ Email conocido
 ### 3. Análisis de Patrones de Teléfono
 
 ```
-# Empresa XYZ:
 - Empleado 1: +34 612 345 xxx
 - Empleado 2: +34 612 345 yyy
 - Empleado 3: +34 612 346 zzz
@@ -267,7 +266,6 @@ Email conocido
 ### 4. Histórico de Cambios
 
 ```
-# Tracking de cambios:
 2022: Número A para usuario X
 2023: Número B para usuario X
 2024: Número C para usuario X
@@ -316,8 +314,7 @@ Email conocido
 
 ## 🔗 Próximo Paso
 
-Después de validar contactos, explora la información multimedia:
-👉 **[05_Busqueda_Inversa_Metadatos.md](05_Busqueda_Inversa_Metadatos.md)**
+Después de validar contactos, consulta [fuentes de brechas](03_Busqueda_Brechas_Datos.md) para revisar exposición con cuidado y sin manejar credenciales.
 
 ---
 

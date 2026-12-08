@@ -1,4 +1,15 @@
-# Herramientas de Automatización OSINT
+---
+title: "Automatización OSINT"
+description: "Presenta herramientas y flujos para automatizar la recopilación y correlación de fuentes abiertas con límites claros y revisión humana."
+tags:
+  - osint
+  - automatizacion
+  - herramientas
+  - reconocimiento
+cover: "/images/article-headers/header-osint-automation.webp"
+---
+
+# Automatización OSINT
 
 ## ¿Por qué automatizar OSINT?
 
@@ -47,13 +58,11 @@ Target: empresa.com
 **Instalación**:
 
 ```bash
-# Linux/Mac
 git clone https://github.com/smicallef/spiderfoot.git
 cd spiderfoot
 pip install -r requirements.txt
 python3 sf.py -l 127.0.0.1:5001
 
-# Windows - Descargar desde https://www.spiderfoot.net/download
 ```
 
 **Uso básico**:
@@ -113,16 +122,12 @@ pip install theHarvester
 **Uso básico**:
 
 ```bash
-# Búsqueda de emails
 theHarvester -d empresa.com -b google
 
-# Múltiples fuentes
 theHarvester -d empresa.com -b google,bing,linkedin,baidu
 
-# Con límite de resultados
 theHarvester -d empresa.com -b google,bing -l 500
 
-# Exportar resultados
 theHarvester -d empresa.com -b google -f reporte.html
 ```
 
@@ -144,16 +149,12 @@ theHarvester -d empresa.com -b google -f reporte.html
 **Ejemplos prácticos**:
 
 ```bash
-# Encontrar infraestructura
 theHarvester -d empresa.com -b all
 
-# Búsqueda específica de emails
 theHarvester -d empresa.com -b crt
 
-# Análisis de GitHub
 theHarvester -d empresa.com -b github
 
-# Generar reporte XML
 theHarvester -d empresa.com -b google,bing -f reporte
 ```
 
@@ -301,17 +302,13 @@ DOMAIN=$1
 
 echo "[*] Iniciando análisis de $DOMAIN"
 
-# Búsqueda DNS
 echo "[+] Resolución DNS..."
 nslookup $DOMAIN
 
-# TheHarvester
 echo "[+] Buscando con TheHarvester..."
 theHarvester -d $DOMAIN -b google,bing,linkedin -f report_harvester
 
-# SpiderFoot (si disponible)
 echo "[+] SpiderFoot..."
-# Adicionar configuración de SpiderFoot aquí
 
 echo "[✓] Análisis completado"
 ```
@@ -358,8 +355,7 @@ echo "[✓] Análisis completado"
 
 ## 🔗 Próximo Paso
 
-Después de automatizar, visualiza los resultados:
-👉 **[08_Visualizacion_Datos.md](08_Visualizacion_Datos.md)**
+Después de recopilar y correlacionar información, organiza los hallazgos con [visualización OSINT](08_Visualizacion_Datos.md).
 
 ---
 

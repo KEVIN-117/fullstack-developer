@@ -21,3 +21,7 @@ Esta sección se orienta a todo lo relacionado con el desarrollo del lado del cl
 - [[Ejemplos y Snippets]]: Códigos reutilizables para UI components.
 
 Usa tags como #frontend para búsquedas rápidas. Enlaza a [[MOC Fullstack]] para visión general.
+
+## Notas técnicas adicionales
+
+- [[Frontend/react native errors|Errores de React Native]].

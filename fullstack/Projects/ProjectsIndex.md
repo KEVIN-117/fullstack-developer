@@ -20,3 +20,7 @@ Esta sección se orienta a la planificación y desarrollo de aplicaciones fullst
 - [[Retros]]: Lecciones aprendidas y bugs resueltos.
 
 Usa tags como #proyecto. Enlaza a [[MOC Frontend]] o [[MOC Backend]] para detalles técnicos.
+
+## Proyecto SIS-414
+
+- [[Projects/SIS-414/PROYECTO SIS-414|Documento del proyecto SIS-414]].

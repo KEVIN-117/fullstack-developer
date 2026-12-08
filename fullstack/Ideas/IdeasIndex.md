@@ -6,16 +6,36 @@ banner: assets/Ideas/IdeasBg.png
 
 Esta sección se orienta al brainstorming rápido y sin estructura en desarrollo fullstack. Enfocada en capturar features, bugs, optimizaciones o conceptos fugaces antes de que se pierdan. No para desarrollo detallado, sino para ideas crudas.
 
-## Propósito Principal
-- Registrar sparks creativos para proyectos o mejoras.
-- Clasificar y refinar ideas en grupo.
-- Enlazar a secciones más formales cuando maduren.
+## Cómo usar esta sección
 
-## Subsecciones Sugeridas
-- [[Features Pendientes]]: Ideas para apps (e.g., auth social en backend).
-- [[Bugs y Fixes]]: Problemas comunes y soluciones rápidas.
-- [[Optimizaciones]]: Performance tips para frontend/backend.
-- [[Brainstorming Sesiones]]: Notas de discusiones grupales.
-- [[Ideas Aleatorias]]: Cualquier cosa fullstack que surja.
+1. Captura cada idea como una nota breve con problema, propuesta y siguiente paso.
+2. Añade un estado: `capturada`, `evaluar`, `en curso` o `descartada`.
+3. Cuando una idea tenga alcance y siguiente acción, enlázala desde [[Projects]].
+4. Si es material de una asignatura, mantenlo en la carpeta de la asignatura y enlázalo aquí.
 
-Usa tags como #idea. Mueve ideas maduras a [[MOC Proyectos]].
+## Ideas y trabajos actuales
+
+- [[sis-211/sis-211]]: índice de ideas y laboratorios de SIS-211.
+- [[sis-211/Sistema Inteligente de Recomendación de Cursos (POO + ML ligero)]]: recomendador de cursos con POO y scoring sencillo.
+- [[sis-211/ KNN desde Cero en Java]]: implementación didáctica de KNN.
+- [[Projects]]: destino para iniciativas que ya pasaron de idea a proyecto.
+
+## Plantilla rápida
+
+```markdown
+---
+estado: capturada
+area: fullstack
+tags:
+  - idea
+---
+# Título
+
+## Problema u oportunidad
+
+## Propuesta
+
+## Próxima acción
+```
+
+Usa enlaces internos para conectar una idea con sus notas técnicas. Evita crear una categoría hasta que haya varias notas que realmente la necesiten.

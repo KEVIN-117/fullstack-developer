@@ -1,4 +1,15 @@
-# Motores de Búsqueda Alternativos
+---
+title: "Buscadores alternativos"
+description: "Compara buscadores generales y especializados y combina sus índices para ampliar la cobertura de una investigación OSINT."
+tags:
+  - osint
+  - buscadores
+  - reconocimiento
+  - fuentes-abiertas
+cover: "/images/article-headers/header-osint-engines.webp"
+---
+
+# Buscadores alternativos
 
 ## ¿Por qué usar múltiples motores?
 
@@ -126,13 +137,9 @@ site:empresa.com "api key"
 **Casos de uso OSINT**:
 
 ```
-# Encontrar cámaras IP conectadas
 cgi-bin/admin
-# Routers expuestos
 type:router
-# Servidores web específicos
 Apache/2.4
-# Por país
 country:US
 ```
 
@@ -154,11 +161,8 @@ country:US
 **Búsquedas**:
 
 ```
-# Por certificado
 "empresa.com"
-# Por nombre de servidor
 parsed.names: empresa.com
-# Por ASN
 autonomous_system.name: "Microsoft"
 ```
 
@@ -243,7 +247,6 @@ DuckDuckGo: site:empresa.com intitle:admin
 ### Osintgram (para Instagram - Paso 6)
 
 ```bash
-# Búsqueda automática en Instagram
 ```
 
 ### TheHarvester (incluye búsqueda multi-motor)
@@ -256,8 +259,7 @@ theharvester -d empresa.com -b google,bing,yandex
 
 ## 🔗 Próximo Paso
 
-Ahora que has dominado la búsqueda en múltiples motores:
-👉 **[03_Busqueda_Brechas_Datos.md](03_Busqueda_Brechas_Datos.md)**
+Ahora que tienes resultados de distintas fuentes, continúa con [análisis de contactos](04_Analisis_Contactos.md) para aprender a corroborarlos.
 
 ---
 

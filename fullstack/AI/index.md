@@ -65,3 +65,12 @@ Usa estos como guías para 6 meses. Enlaza a subnotas para detalles.
 - Acciones: Auditoría de código propio, unir Discords, empezar SOLID + IA fundacional.
 
 Usa tags como #arquitectura, #ia, #roadmap para búsquedas. Enlaza todo a este MOC para grafos conectados. Si necesitas subnotas específicas, ¡avísame!
+
+## Rutas y notas de IA
+
+- [[AI/Learn AI|Entrada a las rutas de aprendizaje]].
+- [[AI/ANEXOS/learning-roadmap|Learning roadmap]].
+- [[AI/ANEXOS/future-learning-roadmap|Future learning roadmap]].
+- [[AI/ANEXOS/ai-mastery-roadmap|AI mastery roadmap]].
+- [[AI/Desarrollo de Apps con LLMs/Desarrollo de Apps con LLMs|Desarrollo de apps con LLMs]].
+- [[AI/Desarrollo de Apps con LLMs/Embeddings y Bases de Datos Vectoriales para NLP|Embeddings y bases vectoriales para NLP]].

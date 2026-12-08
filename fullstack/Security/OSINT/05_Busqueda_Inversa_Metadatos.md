@@ -1,4 +1,15 @@
-# Búsqueda Inversa de Imágenes y Extracción de Metadatos
+---
+title: "Imágenes y metadatos"
+description: "Guía de búsqueda inversa de imágenes y análisis EXIF para evaluar procedencia, contexto y posibles pistas geográficas."
+tags:
+  - osint
+  - imagenes
+  - metadatos
+  - geolocalizacion
+cover: "/images/article-headers/header-osint-images.webp"
+---
+
+# Imágenes y metadatos
 
 ## ¿Por qué es importante el análisis de imágenes?
 
@@ -38,17 +49,14 @@ Las imágenes contienen información valiosa:
 **Casos OSINT**:
 
 ```
-# Valida identidad
 - Foto de perfil en múltiples plataformas
 - Busca dónde más aparece esa foto
 - Identifica cuentas falsas
 
-# Detecta manipulación
 - Búsqueda inversa de foto editada
 - Compara con original
 - Identifica diferencias
 
-# Encuentra ubicación
 - Información de dónde fue publicada
 - Contexto de uso
 - Posibles conexiones
@@ -117,42 +125,31 @@ Software:      Adobe Lightroom
 **Instalación**:
 
 ```bash
-# Linux/Mac
 brew install exiftool
 
-# Windows
-# Descargar desde https://exiftool.org
 ```
 
 **Uso básico**:
 
 ```bash
-# Ver todos los metadatos
 exiftool imagen.jpg
 
-# Ver solo GPS
 exiftool -GPS* imagen.jpg
 
-# Ver solo información de cámara
 exiftool -Make -Model -LensModel imagen.jpg
 
-# Exportar a JSON
 exiftool -json imagen.jpg > metadata.json
 
-# Procesar múltiples imágenes
 exiftool *.jpg > todo_metadata.txt
 
-# Eliminar EXIF (privacidad)
 exiftool -all= -overwrite_original imagen.jpg
 ```
 
 **Casos OSINT**:
 
 ```bash
-# Investigación de foto comprometida
 exiftool foto_sospechosa.jpg
 
-# Analizar múltiples fotos de red social
 for archivo in descargas/*.jpg; do
   echo "=== $archivo ==="
   exiftool "$archivo" | grep -E "GPS|Date|Model"
@@ -319,8 +316,7 @@ Investigación: Mapear movimiento de persona
 
 ## 🔗 Próximo Paso
 
-Con análisis de imágenes dominado, investiga las redes sociales:
-👉 **[06_SOCMINT_Redes_Sociales.md](06_SOCMINT_Redes_Sociales.md)**
+Después de revisar imágenes y metadatos, continúa con [automatización OSINT](07_Herramientas_Automatizacion.md) para conocer cuándo y cómo automatizar tareas repetitivas.
 
 ---
 

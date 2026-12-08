@@ -20,3 +20,7 @@ Esta sección se orienta al almacenamiento y manejo de datos en aplicaciones ful
 - [[Ejemplos y Snippets]]: Queries y schemas para apps reales.
 
 Usa tags como #db. Enlaza a [[MOC Backend]] para uso en servidores.
+
+## Datos JSON y algoritmos
+
+- [[DataBase/Data|Ejemplos de datos JSON y algoritmos de rutas en grilla]].

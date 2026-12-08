@@ -1,4 +1,15 @@
-# Búsqueda en Bases de Datos de Brechas
+---
+title: "Brechas de datos"
+description: "Explica cómo verificar exposición en fuentes de brechas conocidas, limitar el manejo de datos sensibles y documentar hallazgos de forma responsable."
+tags:
+  - osint
+  - brechas-de-datos
+  - privacidad
+  - verificacion
+cover: "/images/article-headers/header-osint-breaches.webp"
+---
+
+# Brechas de datos
 
 ## ¿Qué son las Brechas de Datos?
 
@@ -40,12 +51,10 @@ Estos datos se vuelcan en bases de datos públicas que los investigadores OSINT 
 **Casos OSINT**:
 
 ```
-# Investiga email de empleado
 - buscar@empresa.com
 - usuario@empresa.com
 - contacto@empresa.com
 
-# Encuentra emails alternativos
 - usuario@gmail.com
 - usuario@yahoo.com
 ```
@@ -53,7 +62,6 @@ Estos datos se vuelcan en bases de datos públicas que los investigadores OSINT 
 **API HIBP**:
 
 ```bash
-# Verificar si email fue pwnado
 curl https://haveibeenpwned.com/api/v3/breachedaccount/usuario@ejemplo.com
 ```
 
@@ -93,14 +101,11 @@ curl https://haveibeenpwned.com/api/v3/breachedaccount/usuario@ejemplo.com
 **Casos OSINT**:
 
 ```
-# Busca emails corporativos
 empresa@dominio.com
 
-# Busca por nombre de usuario
 admin_usuario
 username_target
 
-# Busca por teléfono
 +34-123-456-789
 ```
 
@@ -196,30 +201,24 @@ username_target
 ### 1. Búsqueda por Dominio
 
 ```
-# En DeHashed
 busca: @empresa.com
 Resultado: todos los emails de esa empresa en brechas
 
-# En HIBP
 múltiples búsquedas para cada empleado
 ```
 
 ### 2. Búsqueda Inversa
 
 ```
-# Tienes una contraseña, encuentra la cuenta
 busca en DeHashed: "contraseña123"
 
-# Encuentra quién comparte credenciales
 ```
 
 ### 3. Análisis de Patrones
 
 ```
-# Contraseñas débiles
 Patrón: empresa + año = empresa2024
 
-# Variaciones de email
 usuario@gmail.com, usuario@yahoo.com, usuario.apellido@empresa.com
 ```
 
@@ -303,8 +302,7 @@ for email in emails:
 
 ## 🔗 Próximo Paso
 
-Una vez domines la búsqueda de brechas:
-👉 **[04_Analisis_Contactos.md](04_Analisis_Contactos.md)**
+Después de revisar exposición en fuentes de brechas, pasa a [SOCMINT](06_SOCMINT_Redes_Sociales.md) para analizar contenido social público.
 
 ---
 

@@ -1,4 +1,15 @@
-# SOCMINT - Inteligencia en Redes Sociales
+---
+title: "SOCMINT"
+description: "Organiza la investigación de contenido social público mediante identificación, recopilación, análisis temporal y documentación responsable."
+tags:
+  - osint
+  - socmint
+  - redes-sociales
+  - analisis
+cover: "/images/article-headers/header-osint-socmint.webp"
+---
+
+# SOCMINT
 
 ## ¿Qué es SOCMINT?
 
@@ -29,12 +40,10 @@
 **Técnicas**:
 
 ```
-# Búsqueda de perfil
 nombre + ciudad
 nombre + empresa
 nombre + teléfono (si público)
 
-# Información disponible sin ser amigo
 - Foto de perfil
 - Información básica
 - Algunos posts públicos
@@ -82,7 +91,6 @@ python3 osintgram.py
 ```bash
 python3 osintgram.py
 
-# Dentro del programa:
 target username
 info          # Info básica
 posts         # Descargar posts
@@ -95,13 +103,11 @@ locations     # Ubicaciones
 **Casos OSINT**:
 
 ```
-# Mapeo de ubicaciones
 - Descargar todas las fotos
 - Extraer tags de ubicación
 - Crear mapa de movimientos
 - Identificar patrones
 
-# Análisis de relaciones
 - Ver followers y following
 - Identificar círculo social
 - Encontrar conexiones
@@ -123,26 +129,21 @@ locations     # Ubicaciones
 **Técnicas**:
 
 ```
-# Búsqueda de empleados
 site:linkedin.com/in/ "empresa nombre"
 
-# Búsqueda de empleadores
 "empresa" site:linkedin.com
 
-# Búsqueda de skills específicos
 site:linkedin.com "skill" "empresa"
 ```
 
 **Casos OSINT**:
 
 ```
-# Mapeo organizacional
 - Encontrar todos los empleados
 - Identificar estructura
 - Localizar roles específicos
 - Análisis de rotación
 
-# Inteligencia laboral
 - Cambios de empleo
 - Crecimiento de empresa
 - Nuevas áreas de negocio
@@ -164,27 +165,22 @@ site:linkedin.com "skill" "empresa"
 **Herramientas**:
 
 ```
-# Búsqueda avanzada
 from:usuario since:2024-01-01
 until:2024-12-31
 
-# Búsqueda de ubicación
 near:"ciudad" within:15km
 
-# Búsqueda de links
 url:dominio.com
 ```
 
 **Casos OSINT**:
 
 ```
-# Análisis de actividad
 - Patrones de posteo
 - Horarios activos
 - Intereses
 - Conexiones
 
-# Detección de identidad
 - Información personal revelada
 - Ubicaciones compartidas
 - Movimientos públicos
@@ -369,8 +365,7 @@ Posteos activos: 22:00-23:00 (actividad nocturna)
 
 ## 🔗 Próximo Paso
 
-Con SOCMINT dominado, automatiza tus investigaciones:
-👉 **[07_Herramientas_Automatizacion.md](07_Herramientas_Automatizacion.md)**
+Tras revisar contenido social, pasa al [análisis de imágenes y metadatos](05_Busqueda_Inversa_Metadatos.md) y trata cada pista como algo que se debe corroborar.
 
 ---
 
